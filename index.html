@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rozalia meh - متجر الأزياء ومستحضرات التجميل</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body dir="rtl">
+    <header>
+        <div class="header-top">
+            <div class="logo">Rozalia meh</div>
+            <div class="controls">
+                <button class="btn" onclick="toggleLanguage()" id="langBtn">English</button>
+                <button class="btn" onclick="toggleCurrency()" id="currencyBtn">$</button>
+                <div class="cart-icon" onclick="toggleCart()">
+                    🛍️
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" id="nav-home">الرئيسية</a></li>
+                <li><a href="#" id="nav-women">ملابس نسائية</a></li>
+                <li><a href="#" id="nav-beauty">مستحضرات تجميل</a></li>
+                <li><a href="#" id="nav-offers">العروض</a></li>
+                <li><a href="#" id="nav-about">من نحن</a></li>
+                <li><a href="#" id="nav-contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1 id="hero-title">روزاليا مه - الأناقة والجمال</h1>
+        <p id="hero-subtitle">اكتشفي مجموعتنا الفاخرة من الملابس النسائية ومستحضرات التجميل</p>
+        <button class="hero-btn" id="hero-btn">تسوقي الآن</button>
+    </section>
+
+    <div class="category-tabs">
+        <button class="tab-btn active" onclick="filterProducts('all')" id="tab-all">الكل</button>
+        <button class="tab-btn" onclick="filterProducts('clothes')" id="tab-clothes">ملابس</button>
+        <button class="tab-btn" onclick="filterProducts('beauty')" id="tab-beauty">تجميل</button>
+    </div>
+
+    <div class="products-container">
+        <h2 class="section-title" id="products-title">منتجاتنا المميزة</h2>
+        <div class="products-grid" id="productsGrid"></div>
+    </div>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2 id="cart-title">سلة التسوق</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <p id="empty-cart-msg">سلة التسوق فارغة</p>
+            </div>
+        </div>
+        <div class="cart-total" id="cartTotal" style="display: none;">
+            <h3 id="total-label">المجموع:</h3>
+            <p style="font-size: 1.8rem; color: var(--gold); font-weight: 700;" id="totalAmount">0</p>
+            <button class="checkout-btn" id="checkout-btn" onclick="checkout()">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 id="footer-about">عن روزاليا مه</h3>
+                <p id="footer-desc">متجرك الموثوق للأزياء النسائية الفاخرة ومستحضرات التجميل العالمية</p>
+            </div>
+            <div class="footer-section">
+                <h3 id="footer-links">روابط سريعة</h3>
+                <a href="#" id="footer-privacy">سياسة الخصوصية</a>
+                <a href="#" id="footer-terms">الشروط والأحكام</a>
+                <a href="#" id="footer-shipping">الشحن والتوصيل</a>
+            </div>
+            <div class="footer-section">
+                <h3 id="footer-contact">تواصل معنا</h3>
+                <p>📧 info@rozaliameh.com</p>
+                <p>📱 +123 456 7890</p>
+                <p>📍 <span id="footer-location">الموقع</span></p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 Rozalia meh - <span id="footer-rights">جميع الحقوق محفوظة</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
